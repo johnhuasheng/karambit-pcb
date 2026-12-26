@@ -1,0 +1,15 @@
+;TYPE=PLATED
+;Layer: PTH_Through_Via
+;EasyEDA Pro v3.2.91, 2026-06-26 12:33:38
+;Gerber Generator version 0.3
+M48
+METRIC,LZ,0000.00000
+;Hole size 1 = 2.30000 METRIC
+T01C2.30000
+%
+G05
+G90
+T01
+X68.961Y-76.835
+X94.234Y-76.327
+M30
